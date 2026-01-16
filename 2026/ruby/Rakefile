@@ -1,0 +1,8 @@
+# frozen_string_literal: true
+
+require "minitest/test_task"
+
+# named test, sensible defaults
+Minitest::TestTask.create
+
+task(default: :test)
